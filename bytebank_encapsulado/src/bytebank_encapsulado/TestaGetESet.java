@@ -4,18 +4,18 @@ public class TestaGetESet {
 	
 	public static void main(String[] args) {
 		
-		Conta conta = new Conta();
+		Conta conta = new Conta(270506, 1337);
 		
 		//conta.numero = 1337; não pode!
-		conta.setNumero(1337);
+		//conta.setNumero(1337);
 		//System.out.println(conta.numero); não pode!
-		System.out.println(conta.getNumero());
+		//System.out.println(conta.getNumero());
 		
 		conta.deposita(150);
 		System.out.println(conta.getSaldo());
 		
-		conta.setAgencia(270506);
-		System.out.println(conta.getAgencia());
+		//conta.setAgencia(270506);
+		//System.out.println(conta.getAgencia());
 		
 		Cliente goku = new Cliente();
 		//conta.titular = Goku;
